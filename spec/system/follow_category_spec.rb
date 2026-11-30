@@ -6,7 +6,10 @@ RSpec.describe "Category Tracking Toggle", system: true do
 
   let!(:theme) { upload_theme_component }
 
-  before { sign_in(user) }
+  before do
+    SiteSetting.desktop_category_page_style = "categories_and_latest_topics"
+    sign_in(user)
+  end
 
   context "when visiting the categories page" do
     it "mutes the category when clicking the toggle" do
