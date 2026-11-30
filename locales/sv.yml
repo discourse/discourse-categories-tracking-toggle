@@ -5,3 +5,13 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: "Lägg till en knapp för att växla mellan att tysta och följa varje kategori på kategorisidan"
+    settings:
+      tracking_level: "0: Tystad, 1: Normal, 3: Bevakar första inlägget, 4: Följer, 5: Bevakar"
+      tracking_icon: '<a target="_blank" href="https://fontawesome.com/v6/search?o=r&m=free">FontAwesome</a> ikonens namn...'
+      mute_level: "0: Tystad, 1: Normal, 3: Bevakar första inlägget, 4: Följer, 5: Bevakar"
+      include_subcategories: "När inställningen är inaktiverad ändras aviseringsnivån bara för den överordnade kategorin"
+  custom_toggle:
+    toggle_tracking: "Tystad, välj för att följa"
+    toggle_mute: "Följer, välj för att tysta"
